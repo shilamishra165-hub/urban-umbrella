@@ -1,0 +1,27 @@
+index.html
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Website</title>
+<style>
+body { font-family: sans-serif; padding: 20px; background: #f0f0f0; }
+h1 { color: #4f46e5; }
+.card { background: white; padding: 15px; margin-top: 20px; border-radius: 10px; }
+</style>
+</head>
+<body>
+
+<h1>नमस्ते! यह मेरी GitHub वेबसाइट है</h1>
+<div class="card">
+  <h2>About Me</h2>
+  <p>मैं Salman हूँ और यह मेरी पहली GitHub Website है।</p>
+</div>
+
+<div class="card">
+  <h2>Contact</h2>
+  <p>📞 1234567890</p>
+  <p>📧 email@example.com</p>
+</div>
+
+</body>
+</html>
